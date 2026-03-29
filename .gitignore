@@ -1,0 +1,17 @@
+# Godot 4+ specific ignores
+.godot/
+*.import
+
+# Export
+*.apk
+*.ipa
+*.aab
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo

@@ -1,0 +1,26 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/musubi_projectile.gd" id="1"]
+
+[sub_resource type="CircleShape2D" id="1"]
+radius = 20.0
+
+[node name="MusubiProjectile" type="RigidBody2D"]
+gravity_scale = 0.0
+script = ExtResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("1")
+
+[node name="TrailParticles" type="GPUParticles2D" parent="."]
+emitting = false
+amount = 10
+lifetime = 0.5
+
+[node name="SplatParticles" type="GPUParticles2D" parent="."]
+emitting = false
+amount = 15
+lifetime = 0.6
+one_shot = true
